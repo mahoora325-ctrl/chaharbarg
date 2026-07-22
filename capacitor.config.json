@@ -1,0 +1,8 @@
+{
+  "appId": "ir.chaharbarg.scorekeeper",
+  "appName": "چهاربرگ یا یازده",
+  "webDir": "dist",
+  "server": {
+    "androidScheme": "https"
+  }
+}
